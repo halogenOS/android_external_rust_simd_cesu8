@@ -1,0 +1,18 @@
+{
+  "features": [
+    "default",
+    "std"
+  ],
+  "min_sdk_version": "29",
+  "run_cargo": false,
+  "package": {
+    "simd_cesu8": {
+      "license_text": [
+        "LICENSE-APACHE"
+      ]
+    }
+  },
+  "workspace_excludes": [
+    "dev_util"
+  ]
+}
